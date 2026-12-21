@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyLink — texnik ishlar</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Saytda texnik ishlar olib borilmoqda. Tez orada qaytamiz.">
+<link rel="icon" href="/icon.png">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f6ff;color:#0b0b10;display:flex;align-items:center;justify-content:center;padding:24px;overflow:hidden;position:relative}
+  .glow{position:fixed;border-radius:50%;filter:blur(80px);opacity:.55;z-index:0;animation:float 12s ease-in-out infinite}
+  .g1{width:420px;height:420px;background:#3461f5;top:-140px;left:-120px}
+  .g2{width:360px;height:360px;background:#5cc8ff;bottom:-120px;right:-100px;animation-delay:-6s}
+  @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,20px) scale(1.08)}}
+  .card{position:relative;z-index:1;max-width:440px;width:100%;background:rgba(255,255,255,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(52,97,245,.12);border-radius:28px;padding:40px 32px;text-align:center;box-shadow:0 30px 80px -30px rgba(52,97,245,.35)}
+  .logo{width:72px;height:72px;border-radius:20px;display:block;margin:0 auto 24px;box-shadow:0 12px 30px -10px rgba(52,97,245,.5)}
+  .gear{display:inline-flex;align-items:center;gap:8px;background:#eef2ff;color:#3461f5;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+  .gear svg{width:16px;height:16px;animation:spin 4s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  h1{font-size:26px;line-height:1.25;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+  p{font-size:15px;line-height:1.6;color:#4b5068}
+  .ru{margin-top:22px;padding-top:20px;border-top:1px solid #e6e9f5}
+  .ru h2{font-size:17px;font-weight:700;margin-bottom:6px;color:#0b0b10}
+  .ru p{font-size:14px}
+  .bar{height:6px;border-radius:99px;background:#e6e9f5;overflow:hidden;margin:26px auto 0;max-width:220px}
+  .bar i{display:block;height:100%;width:40%;border-radius:99px;background:linear-gradient(90deg,#3461f5,#5cc8ff);animation:load 1.8s ease-in-out infinite}
+  @keyframes load{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+  @media (prefers-color-scheme:dark){
+    body{background:#0b0b10;color:#f4f6ff}
+    .card{background:rgba(20,22,32,.82);border-color:rgba(92,200,255,.14)}
+    .gear{background:rgba(52,97,245,.18);color:#8fb0ff}
+    p{color:#a7adc4}
+    .ru{border-color:#262a3a}.ru h2{color:#f4f6ff}
+    .bar{background:#262a3a}
+  }
+  @media (prefers-reduced-motion:reduce){.glow,.gear svg,.bar i{animation:none}}
+</style>
+</head>
+<body>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <main class="card">
+    <img class="logo" src="/icon.png" alt="MyLink">
+    <span class="gear"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Texnik ishlar</span>
+    <h1>Saytda texnik ishlar olib borilmoqda</h1>
+    <p>Sayt vaqtincha ishlamayapti. Tez orada qaytamiz — sahifalaringiz va ma'lumotlaringiz to'liq saqlanmoqda.</p>
+    <div class="ru">
+      <h2>Ведутся технические работы</h2>
+      <p>Сайт временно недоступен. Скоро вернёмся — ваши страницы и данные в полной сохранности.</p>
+    </div>
+    <div class="bar"><i></i></div>
+  </main>
+</body>
+</html>
